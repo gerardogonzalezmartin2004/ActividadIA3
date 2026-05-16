@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efb1d829dcb3d3b4c834cea42b2a8c85, type: 3}
+  m_Name: Distance Decision 5
+  m_EditorClassIdentifier: Assembly-CSharp::IA.Decisions.DecisionTree.Samples.DistanceDecision
+  trueNode: {fileID: 11400000, guid: 53afcd141a733c44aa9b1dcaac47e289, type: 2}
+  falseNode: {fileID: 11400000, guid: c73ea91440c58ec438d53d5e517a6d2c, type: 2}
+  minDistance: 5
