@@ -4,6 +4,7 @@ using ActividadIA3.Core;
 
 namespace ActividadIA3.Agents
 {
+    // este scriopt hace que el agente se mueva hacia un objetivo usando arrive, y ademas se separe de sus companeros usando separation. El objetivo puede ser un slot de formacion o un punto de rally libre, dependiendo del modo en que este el agente
     [RequireComponent(typeof(Rigidbody2D))]
     public class FormationAgent : MonoBehaviour
     {
@@ -34,7 +35,10 @@ namespace ActividadIA3.Agents
 
         private void Awake()
         {
-            if (rb == null) rb = GetComponent<Rigidbody2D>();
+            if (rb == null) 
+            {
+                rb = GetComponent<Rigidbody2D>();
+            }
             if (targetSlot == null)
             {
                 var go = new GameObject(name + "_SlotTarget");

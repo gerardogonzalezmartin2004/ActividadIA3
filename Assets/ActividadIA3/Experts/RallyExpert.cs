@@ -6,6 +6,7 @@ using ActividadIA3.Agents;
 
 namespace ActividadIA3.Experts
 {
+    // este expert se encarga de manejar el rally point de los agentes. Si hay un punto de rally activo en la pizarra, los agentes se moveran hacia ese punto usando el modo RallyLibre. Si no hay un punto de rally activo, los agentes volveran a su formacion usando el modo Formacion. El expert tiene una insistencia alta cuando se activa un rally point o cuando se desactiva un rally point, para asegurar que los agentes respondan rapidamente a estos cambios.
     public class RallyExpert : Expert
     {
         public const string KEY_RALLY_TARGET = "rallyTarget";
